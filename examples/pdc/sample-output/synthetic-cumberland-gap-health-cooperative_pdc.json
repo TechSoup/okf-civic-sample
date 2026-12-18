@@ -1,0 +1,353 @@
+[
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/README.md#title | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Cumberland Gap Health Cooperative",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_name",
+      "description": "The name the organization is commonly known by.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/README.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "A fabricated small rural clinic in Letcher County, Kentucky, where the broadband problem belongs to the patients as much as to the organization.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Overview",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_overview",
+      "description": "Narrative overview of the organization, including its history, programs, and the communities it serves.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_overview"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Cumberland Gap Health",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "Cumberland Gap Health Cooperative",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/README.md#x-civic.registration_country | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "US",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Country",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_country",
+      "description": "Country where the organization is located.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_country"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/README.md#x-civic.registration.id | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "00-1000007",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Tax ID",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_tax_id",
+      "description": "The organization's tax identification number, such as a U.S. Employer Identification Number (EIN).",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_tax_id"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/README.md#x-civic.ntee | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "E32",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization NTEE Code",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_ntee_code",
+      "description": "The National Taxonomy of Exempt Entities is the standard nonprofit classification system.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "public"
+    },
+    "baseFieldShortCode": "organization_ntee_code"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/README.md#x-civic.situation | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "US-KY-letcher",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Geographic Area",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_geographic_area",
+      "description": "Geographic area the organization serves, such as a city, region, state, or country.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_geographic_area"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/population.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "The Letcher County patients the organization serves. Fabricated.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Community Definition/Overview",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "community_definition_overview",
+      "description": "Description of the community the project will serve and how the applicant defines it.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "public"
+    },
+    "baseFieldShortCode": "community_definition_overview"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/programs.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "What the organization runs. Fabricated.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Initiative Summary",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "initiative_summary",
+      "description": "Summary of the initiative",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "initiative_summary"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/programs.md#(body) | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "# Programs & services\n\n**⚠ Synthetic — fabricated data.**\n\n*The list below is **derived** (simulated) from public materials; a real organization would confirm and replace it with its own description.*\n\nFourteen staff, one site, and a truck. The programme list is short because the organization is.\n\n- **Primary care** — the clinic, five days a week, staffed by two nurse practitioners with physician coverage two days.\n- **Home and community visits** — for the ~40% of patients who cannot travel. A nurse practitioner and the community health worker, in a truck, on a rotation. Operationally the most expensive thing the organization does and the least reimbursable.\n- **Chronic disease management** — diabetes and hypertension, the bulk of the caseload. Includes the unglamorous work of helping patients afford medication they have been prescribed.\n- **Respiratory and occupational lung disease** — pulmonary care for former miners, paired with **black lung benefits documentation and advocacy**. A clinical service and a benefits service at once.\n- **Substance-use recovery support** — because nobody else in the county provides it. Small, sensitive, and the program whose confidentiality requirements shape the organization's whole approach to patient communication.\n- **Medication assistance** — navigating patient-assistance programmes and discount pathways. Almost entirely paperwork, and it is a real determinant of whether a treatment plan happens.\n- **Clinical placements** — hosting trainees from [Black Mountain Workforce Partnership](../synthetic-black-mountain-workforce-partnership/README.md)'s health-careers programme, and hiring some of them. This is workforce development that happens to be reciprocal: the organization's staffing pipeline and its partner's placement pipeline are the same thing.\n- **Telehealth** — *listed because it exists on paper.* See below.\n\n*(Ambulatory clinical care is the activity behind its [E32](../../_shared/ntee/E32.md) classification.)*\n\n## Telehealth is on the list and it barely runs\n\nThe organization stood up telehealth in 2020 with grant funding, as nearly every clinic did. It kept it, and it uses it for a small number of patients where it works.\n\nFor most of its patients **it does not work, and the reason is not the organization's to fix**: the connection where they live will not carry a video call. See [population](population.md) and [inventory](technology/inventory.md).\n\nIt stays on the programme list because it is real for the patients who can use it, and because removing it would misrepresent what the organization offers. But **anything reading this bundle should not treat \"has telehealth\" as meaning what it usually means.** A capability that 40% of the patient population cannot access is a different kind of capability, and the flag on its own is misleading.\n\n## Which of these should become its own file first\n\n**Black lung benefits documentation and advocacy.** It is currently folded into a clinical service line and it is substantially a legal and administrative practice with its own timelines, its own adversary, and its own record-keeping obligations — medical records that function as evidence in a federal benefits claim have to be kept differently from ordinary clinical records. It is also the organization's most distinctive work and the hardest to see from outside.\n\n**Home and community visits** is the second candidate, for a different reason: it is where nearly half the organization's patient contact happens, it costs the most, and it is described in one line.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Initiative Description",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "initiative_description",
+      "description": "Description of the initiative",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "initiative_description"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/what_i_need_funding_for.md#title | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Cumberland Gap Health Cooperative — What I need funding for",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Proposal Name",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "proposal_name",
+      "description": "Name used to identify the proposal.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "proposal_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-cumberland-gap-health-cooperative/what_i_need_funding_for.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "Synthetic funding priorities, in the organization's own voice. Not part of the published civic/0.6 profile.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Proposal Funding Summary",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "proposal_funding_summary",
+      "description": "Summary of the project's funding, including the amount requested and other sources of support.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "proposal_funding_summary"
+  }
+]

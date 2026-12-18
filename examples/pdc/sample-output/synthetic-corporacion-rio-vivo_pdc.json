@@ -1,0 +1,380 @@
+[
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/README.md#title | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Corporación Río Vivo",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_name",
+      "description": "The name the organization is commonly known by.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/README.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "A fabricated Colombian watershed-defense organization where digital security is physical security, and where the communities own their own data.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Overview",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_overview",
+      "description": "Narrative overview of the organization, including its history, programs, and the communities it serves.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_overview"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Corporación Río Vivo",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Living River Corporation",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "Corporación Río Vivo",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/README.md#x-civic.registration_country | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "CO",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Country",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_country",
+      "description": "Country where the organization is located.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_country"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/README.md#x-civic.registration.id | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "900.000.000-0",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Tax ID",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_tax_id",
+      "description": "The organization's tax identification number, such as a U.S. Employer Identification Number (EIN).",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_tax_id"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/README.md#x-civic.registration.legal_form | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "ESAL — entidad sin ánimo de lucro (corporación)",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Entity Type",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_entity_type",
+      "description": "Legal form of the organization, such as nonprofit corporation, trust, LLC, or government entity.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_entity_type"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/README.md#x-civic.situation | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "CO-VAC-cali",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Geographic Area",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_geographic_area",
+      "description": "Geographic area the organization serves, such as a city, region, state, or country.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_geographic_area"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/population.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "The river communities the organization accompanies. Fabricated.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Community Definition/Overview",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "community_definition_overview",
+      "description": "Description of the community the project will serve and how the applicant defines it.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "public"
+    },
+    "baseFieldShortCode": "community_definition_overview"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/programs.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "What the organization runs. Fabricated.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Initiative Summary",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "initiative_summary",
+      "description": "Summary of the initiative",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "initiative_summary"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/programs.md#(body) | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "# Programs & services\n\n**⚠ Synthetic — fabricated data.**\n\n*The list below is **derived** (simulated) from public materials; a real organization would confirm and replace it with its own description. In a real Colombian bundle the Spanish would be canonical.*\n\n- **Community water monitoring** — about thirty points on two tributaries, sampled by trained community monitors using field instruments, with periodic accredited-laboratory verification. The technical core, and the source of the safety considerations in [README](README.md).\n- **Technical support in *consulta previa*** — helping communities understand and respond to what is proposed for their territory. The organization supports; the community consults. It does not speak for anyone.\n- **Administrative and legal action** — *acciones populares*, *tutelas*, and interventions in environmental licensing. Brought with or on behalf of communities, on their instruction.\n- **Accompaniment of the eleven community organizations** — the connective work: showing up, translating between a technical process and an *asamblea*, and being available when something happens at three in the morning. Hardest to describe and most of what the organization does.\n- **Environmental education** — with schools and community groups, in Spanish, oral and practical.\n- **Coalition practice** — methodology exchange with [Riverbend Air](../synthetic-riverbend-air-alliance/README.md) in Detroit and [Gulf Corridor](../synthetic-gulf-corridor-justice-project/README.md) in Louisiana.\n\n## Accompaniment is the programme and it is nearly unreportable\n\n*Acompañamiento* is the organization's central activity and it does not produce countable units. It is presence, availability, and relationships that took a decade. There is no output measure that captures it, and every attempt produces something misleading — meetings attended, kilometres driven, calls answered.\n\nWorth noting because it is a recurring problem for organizations like this: **the work that matters most is the work a reporting framework cannot see**, so it gets described as overhead or as a vague preamble to the countable programmes. Funders fund the monitoring; the monitoring works because of the accompaniment.\n\n## Which of these should become its own file first\n\n**Community water monitoring**, but not for the usual reason. It should be separated because it is the programme with **safety implications, a data-sovereignty arrangement, and eleven separate owners** — and because folding it in with environmental education means those considerations are not stated anywhere near the activity that generates them.\n\n**Consulta previa support** is the second candidate: a distinct legal process with its own timelines, its own risk of being co-opted, and a clear boundary about who speaks that deserves stating explicitly rather than implicitly.\n\n## A note the coalition makes visible\n\nThe three coalition organizations run **recognizably the same programme** — community-led environmental monitoring feeding regulatory intervention. Placed side by side:\n\n| | [Detroit](../synthetic-riverbend-air-alliance/programs.md) | [Louisiana](../synthetic-gulf-corridor-justice-project/programs.md) | **Here** |\n|---|---|---|---|\n| Publishes monitoring locations | Yes, on a public map | Yes, in a public archive | **No — a safety decision** |\n| Names contributors | Sensor hosts confidential | — | **Never** |\n| Who owns the data | The organization | The organization | **The eleven communities** |\n| Principal risk | Losing the data | Data authenticity challenged | **Someone being killed** |\n\n**Same method, three risk environments, three incompatible sets of correct practice.** A coalition sharing a \"common data format\" — which these three do — has to accommodate that, and a format designed around the first two would push this organization toward publishing things it must not publish.\n\nThat is a real design lesson for anyone building shared schemas across an international network, and it is why this coalition triangle is in the collection.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Initiative Description",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "initiative_description",
+      "description": "Description of the initiative",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "initiative_description"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/what_i_need_funding_for.md#title | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Corporación Río Vivo — What I need funding for",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Proposal Name",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "proposal_name",
+      "description": "Name used to identify the proposal.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "proposal_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-corporacion-rio-vivo/what_i_need_funding_for.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "Synthetic funding priorities, in the organization's own voice. Not part of the published civic/0.6 profile.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Proposal Funding Summary",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "proposal_funding_summary",
+      "description": "Summary of the project's funding, including the amount requested and other sources of support.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "proposal_funding_summary"
+  }
+]

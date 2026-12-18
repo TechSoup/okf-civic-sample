@@ -1,0 +1,380 @@
+[
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/README.md#title | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Eastside Harvest Collective",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_name",
+      "description": "The name the organization is commonly known by.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/README.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "A fabricated Detroit urban-farming and food-distribution organization, with a deliberately unreconciled budget.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Overview",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_overview",
+      "description": "Narrative overview of the organization, including its history, programs, and the communities it serves.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_overview"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Eastside Harvest",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "Eastside Harvest Collective",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/README.md#x-civic.registration_country | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "US",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Country",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_country",
+      "description": "Country where the organization is located.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_country"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/README.md#x-civic.registration.id | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "00-1000001",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Tax ID",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_tax_id",
+      "description": "The organization's tax identification number, such as a U.S. Employer Identification Number (EIN).",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_tax_id"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/README.md#x-civic.ntee | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "K30",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization NTEE Code",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_ntee_code",
+      "description": "The National Taxonomy of Exempt Entities is the standard nonprofit classification system.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "public"
+    },
+    "baseFieldShortCode": "organization_ntee_code"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/README.md#x-civic.ntee | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "K20",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization NTEE Code",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_ntee_code",
+      "description": "The National Taxonomy of Exempt Entities is the standard nonprofit classification system.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "public"
+    },
+    "baseFieldShortCode": "organization_ntee_code"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/README.md#x-civic.situation | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "US-MI-detroit",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Geographic Area",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_geographic_area",
+      "description": "Geographic area the organization serves, such as a city, region, state, or country.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_geographic_area"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/population.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "The households and neighborhoods the organization serves. Fabricated.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Community Definition/Overview",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "community_definition_overview",
+      "description": "Description of the community the project will serve and how the applicant defines it.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "public"
+    },
+    "baseFieldShortCode": "community_definition_overview"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/programs.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "What the organization runs. Fabricated.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Initiative Summary",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "initiative_summary",
+      "description": "Summary of the initiative",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "initiative_summary"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/programs.md#(body) | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "# Programs & services\n\n**⚠ Synthetic — fabricated data.**\n\n*The list below is **derived** (simulated) from public materials; a real organization would confirm and replace it with its own description.*\n\nEastside Harvest's programming clusters around growing food and moving it a short distance:\n\n- **Four farm sites** — roughly six acres across city-owned and land-bank parcels, in production March through November.\n- **Weekly produce distribution** — open-door, no documentation required, at the sites and at two partner locations.\n- **Youth farm crew** — paid seasonal work for 18–24 young people ages 16–24, covering growing, harvest, and market work. Crew members who finish a season and want a skilled trade are referred to [synthetic-Motor City Trades Institute](../synthetic-motor-city-trades-institute/README.md).\n- **Cooking and preservation workshops** — run at the distribution sites, seasonal to whatever came out of the ground that week.\n- **Corner-store fresh produce partnership** — supplying a small number of neighborhood stores that previously carried no fresh vegetables.\n\n*(Food distribution is the activity behind its [K30](../../_shared/ntee/K30.md) classification; the growing operation is why it also carries [K20](../../_shared/ntee/K20.md).)*\n\nOnce the organization confirms these, each program can become its own file — making this a folder — with its own sites, seasons, participant counts, and links to the technology and volunteers that support it. The **corner-store partnership** is the likeliest first candidate, since it has a different funder, a different reporting cycle, and a different failure mode than everything else here.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Initiative Description",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "initiative_description",
+      "description": "Description of the initiative",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "initiative_description"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/what_i_need_funding_for.md#title | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Eastside Harvest Collective — What I need funding for",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Proposal Name",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "proposal_name",
+      "description": "Name used to identify the proposal.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "proposal_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-eastside-harvest-collective/what_i_need_funding_for.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "Synthetic funding priorities, in the organization's own voice. Not part of the published civic/0.6 profile.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Proposal Funding Summary",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "proposal_funding_summary",
+      "description": "Summary of the project's funding, including the amount requested and other sources of support.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "proposal_funding_summary"
+  }
+]
