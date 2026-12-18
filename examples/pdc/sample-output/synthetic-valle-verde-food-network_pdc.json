@@ -1,0 +1,380 @@
+[
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/README.md#title | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Valle Verde Food Network",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_name",
+      "description": "The name the organization is commonly known by.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/README.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "A fabricated Central Valley food-security organization serving farmworker communities across unincorporated Fresno County.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Overview",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_overview",
+      "description": "Narrative overview of the organization, including its history, programs, and the communities it serves.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_overview"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Valle Verde",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "Valle Verde Food Network",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/README.md#x-civic.registration_country | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "US",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Country",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_country",
+      "description": "Country where the organization is located.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_country"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/README.md#x-civic.registration.id | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "00-1000004",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Tax ID",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_tax_id",
+      "description": "The organization's tax identification number, such as a U.S. Employer Identification Number (EIN).",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_tax_id"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/README.md#x-civic.ntee | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "K30",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization NTEE Code",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_ntee_code",
+      "description": "The National Taxonomy of Exempt Entities is the standard nonprofit classification system.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "public"
+    },
+    "baseFieldShortCode": "organization_ntee_code"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/README.md#x-civic.ntee | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "K31",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization NTEE Code",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_ntee_code",
+      "description": "The National Taxonomy of Exempt Entities is the standard nonprofit classification system.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "public"
+    },
+    "baseFieldShortCode": "organization_ntee_code"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/README.md#x-civic.situation | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "US-CA-fresno",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Geographic Area",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_geographic_area",
+      "description": "Geographic area the organization serves, such as a city, region, state, or country.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_geographic_area"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/population.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "The farmworker households the organization serves. Fabricated.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Community Definition/Overview",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "community_definition_overview",
+      "description": "Description of the community the project will serve and how the applicant defines it.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "public"
+    },
+    "baseFieldShortCode": "community_definition_overview"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/programs.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "What the organization runs. Fabricated.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Initiative Summary",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "initiative_summary",
+      "description": "Summary of the initiative",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "initiative_summary"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/programs.md#(body) | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "# Programs & services\n\n**⚠ Synthetic — fabricated data.**\n\n*The list below is **derived** (simulated) from public materials; a real organization would confirm and replace it with its own description.*\n\nValle Verde's programming is nine routes and the things that hang off them.\n\n- **Mobile pantry routes** — nine routes on a two-week cycle, reaching 17 unincorporated communities. Four vehicles, a paid driver-coordinator each, and volunteers who load at the warehouse. This is the organization; everything else attaches to it.\n- **Produce recovery** — collecting from regional packing houses fruit and vegetables that fail cosmetic grading but are perfectly good food. Highly seasonal, occasionally overwhelming: a donated forty-bin lot of stone fruit is a gift and a logistics emergency at the same time.\n- **Promotora program** — eleven community health and outreach workers from the communities they serve, speaking Spanish, Mixtec, or Triqui. They carry information about the pantry, and increasingly about everything else, which is both the program's strength and a load problem nobody has solved.\n- **Bottled water distribution** — for communities whose domestic wells fail nitrate or arsenic standards. The organization is candid that this is a stopgap for an infrastructure failure it cannot fix and did not cause.\n- **Nutrition and preparation sessions** — run by promotoras, oral and demonstration-based rather than handout-based, keyed to whatever the recovery stream produced that month.\n- **Referral to legal services** — an advocate from [synthetic-Central Valley Farmworker Law Center](../synthetic-central-valley-farmworker-law-center/README.md) rides two routes a month. Wage theft and housing conditions surface in the pantry line before they surface anywhere else.\n\n*(Food distribution is the activity behind its [K30](../../_shared/ntee/K30.md) classification; the warehouse and recovery operation is why it also carries [K31](../../_shared/ntee/K31.md).)*\n\n## Which of these should become its own file first\n\n**Bottled water distribution.** It has nothing to do with food, it exists because of a drinking-water infrastructure failure, it has its own funder and its own end condition — the organization wants to stop doing it — and describing it as a food program obscures what it actually is. It is also the program most likely to be misclassified by anything reading this bundle, since the organization's classification codes are all about food.\n\nThe **promotora program** is the second candidate, because it has quietly become the organization's most valuable asset and its least defined one. It is currently a bullet inside a food program and it is functioning as the trusted communications infrastructure for seventeen communities.\n\n## A note on the route cycle\n\nRoutes run on a **two-week cycle, not weekly**, and the cycle is what makes the technology problem in this bundle hard. A driver-coordinator is out of contact for most of a route day — see [inventory](technology/inventory.md) — so route data arrives in batches, on paper, up to two weeks after the fact. That lag is the reason the organization cannot see a demand spike until it has passed.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Initiative Description",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "initiative_description",
+      "description": "Description of the initiative",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "initiative_description"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/what_i_need_funding_for.md#title | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Valle Verde Food Network — What I need funding for",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Proposal Name",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "proposal_name",
+      "description": "Name used to identify the proposal.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "proposal_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-valle-verde-food-network/what_i_need_funding_for.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "Synthetic funding priorities, in the organization's own voice. Not part of the published civic/0.6 profile.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Proposal Funding Summary",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "proposal_funding_summary",
+      "description": "Summary of the project's funding, including the amount requested and other sources of support.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "proposal_funding_summary"
+  }
+]

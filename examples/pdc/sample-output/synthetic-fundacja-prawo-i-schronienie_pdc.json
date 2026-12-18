@@ -1,0 +1,380 @@
+[
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/README.md#title | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Fundacja Prawo i Schronienie",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_name",
+      "description": "The name the organization is commonly known by.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/README.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "A fabricated Warsaw foundation providing legal aid to refugees and migrants — the collection's GDPR bundle, and the one with the most machine-readable registry.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Overview",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_overview",
+      "description": "Narrative overview of the organization, including its history, programs, and the communities it serves.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_overview"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Fundacja Prawo i Schronienie",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Law and Shelter Foundation",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/README.md#aliases | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "Fundacja Prawo i Schronienie",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization DBA Name",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_dba_name",
+      "description": "Name the organization operates under if it differs from its legal name (\"doing business as\").",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_dba_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/README.md#x-civic.registration_country | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "PL",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Country",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_country",
+      "description": "Country where the organization is located.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_country"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/README.md#x-civic.registration.id | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "0000000000",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Tax ID",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_tax_id",
+      "description": "The organization's tax identification number, such as a U.S. Employer Identification Number (EIN).",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_tax_id"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/README.md#x-civic.registration.legal_form | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "fundacja (foundation)",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Entity Type",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_entity_type",
+      "description": "Legal form of the organization, such as nonprofit corporation, trust, LLC, or government entity.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_entity_type"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/README.md#x-civic.situation | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "PL-MZ-warszawa",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Organization Geographic Area",
+      "category": "organization",
+      "dataType": "string",
+      "shortCode": "organization_geographic_area",
+      "description": "Geographic area the organization serves, such as a city, region, state, or country.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "organization_geographic_area"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/population.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "The refugees and migrants the organization represents. Fabricated.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Community Definition/Overview",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "community_definition_overview",
+      "description": "Description of the community the project will serve and how the applicant defines it.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "public"
+    },
+    "baseFieldShortCode": "community_definition_overview"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/programs.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "What the organization runs. Fabricated.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Initiative Summary",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "initiative_summary",
+      "description": "Summary of the initiative",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "initiative_summary"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/programs.md#(body) | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "# Programs & services\n\n**⚠ Synthetic — fabricated data.**\n\n*The list below is **derived** (simulated) from public materials; a real organization would confirm and replace it with its own description. In a real Polish bundle this list would be canonical in Polish — see the language note in [README](README.md).*\n\n- **Temporary protection advice and status renewal** — the highest-volume work. Renewals, documentation, PESEL registration questions, access to healthcare and schooling, and employment. Administrative rather than adversarial, and enormous in aggregate.\n- **Asylum procedure representation** — the full procedure, including appeals. Small in number, heavy per matter, and where the foundation's litigation capacity goes.\n- **Border cases** — matters arising from the Belarus border situation. The hardest work the organization does, legally and practically, and the most likely to end in litigation about whether a procedure was followed at all.\n- **Residence and work permits** — third-country nationals, including the structural problem of a permit tied to one employer.\n- **Migrant employment rights** — unpaid wages, unlawful conditions, and cases where enforcing a right risks the permit that depends on the job.\n- **Strategic litigation** — a small number of cases taken for the precedent, often in cooperation with other Polish organizations and occasionally at EU level.\n- **Information clinics** — group sessions in Ukrainian and Russian, in community venues, which reach people who will not come to a law office. Structurally the same insight [Frogtown Table](../synthetic-frogtown-community-table/programs.md) and the [California Law Center](../synthetic-central-valley-farmworker-law-center/programs.md) both reached independently.\n\n## The 2022 discontinuity, and why it matters for a data corpus\n\nBefore 2022 this organization was small and asylum-focused, handling perhaps 300 matters a year. From 2022 its volume increased roughly eightfold, its dominant client group changed, and its work shifted from adversarial procedure toward administrative advice at scale.\n\n**It is functionally a different organization operating under the same registration.**\n\nWorth flagging because a corpus that stores an organization's programmes as a current-state list **cannot represent this**. Anything comparing this organization to its own history, or reading a trend across its reported figures, will produce nonsense across the 2022 boundary. There is no field in the current bundle structure for \"the shape of this organization changed on a date,\" and this bundle is the clearest case in the collection for wanting one.\n\nThe same issue exists in smaller form elsewhere — [Sierra Foothills](../synthetic-sierra-foothills-community-health/programs.md) absorbed a clinic in 2023 — but here it is the central fact.\n\n## Which of these should become its own file first\n\n**Temporary protection advice.** It is the majority of the organization's volume, it has its own funding, its own procedures, and its own approaching cliff — a temporary framework in its fourth year, whose eventual end will require the organization to do something it has never done at this scale. It is one bullet in a list of seven.\n\n**Border cases** is the second candidate, for the opposite reason: very few matters, disproportionate legal and reputational weight, distinct risk to staff, and its own confidentiality considerations.\n\n## A note on funding that has no US analogue\n\nPart of this organization's individual support arrives through the **1% mechanism** — Polish taxpayers may designate 1% of their income tax to a specified OPP. It behaves unlike either American individual giving or government funding: it is annual, seasonal, driven by a designation campaign, and the organization does not know who its donors are.\n\nThat last part matters for anyone modelling nonprofit finance across jurisdictions. **A funding stream can be substantial and completely non-cultivatable** — there is no donor record, no stewardship, no renewal relationship. It also means this organization's \"individual giving\" figure cannot be compared with a US organization's without knowing that.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Initiative Description",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "initiative_description",
+      "description": "Description of the initiative",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "initiative_description"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/what_i_need_funding_for.md#title | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "synthetic-Fundacja Prawo i Schronienie — What I need funding for",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Proposal Name",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "proposal_name",
+      "description": "Name used to identify the proposal.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "proposal_name"
+  },
+  {
+    "file": null,
+    "batch": {
+      "notes": "organizations/synthetic-fundacja-prawo-i-schronienie/what_i_need_funding_for.md#description | okf-civic-sample bundle_to_pdc.py execution 1797529092188",
+      "source": {
+        "label": "TechSoup",
+        "dataProvider": {
+          "name": "TechSoup",
+          "shortCode": "techsoup"
+        },
+        "dataProviderShortCode": "techsoup"
+      }
+    },
+    "value": "Synthetic funding priorities, in the organization's own voice. Not part of the published civic/0.6 profile.",
+    "goodAsOf": null,
+    "baseField": {
+      "label": "Proposal Funding Summary",
+      "category": "project",
+      "dataType": "string",
+      "shortCode": "proposal_funding_summary",
+      "description": "Summary of the project's funding, including the amount requested and other sources of support.",
+      "localizations": {},
+      "valueRelevanceHours": null,
+      "sensitivityClassification": "restricted"
+    },
+    "baseFieldShortCode": "proposal_funding_summary"
+  }
+]
